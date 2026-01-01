@@ -1,0 +1,24 @@
+<?php
+if(isset($_POST["btn-submit"])
+{
+$user=$_POST["username"];
+$pass=$_POSt["Password"];
+$conn=mysquli_connect("localhost","root","","db_student_S7");
+if(!$conn)
+{
+die("could.not connect to database.mysquli_connect_error()");
+}
+$sql="select name,password from student where name='$user' and password = "$pass";
+$result=mysqli_query($conn.$sql);
+if(mysqli_num_rows($result)>0)
+{
+header("location:welcome.php");
+exit();
+}
+else
+{
+if(! empty($user)$$! empty($pass))
+{
+echo"Incorrect username and password.please try again.....<br>";
+}}
+?>

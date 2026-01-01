@@ -1,0 +1,56 @@
+<html>
+
+	<head>
+		<title>Simle calculator </title>
+	</head>
+
+	<body>
+		<h2>Simle calculator </h2>
+		<form>
+		   <label>First Number</label>
+		      <input type="text" size=15 id="x"><br><br>
+
+		    <label>second Number</label>
+ 		       <input type="text" size=15 id="y"><br><br>
+
+		     <label>Result</label>
+		        <input type="text" size=15 readonly id="result"><br><br>
+		
+		     <input type="button" value="ADD" onclick="sum()">
+		     <input type="button" value="SUB" onclick="sub()">
+		     <input type="button" value="MUL" onclick="mult()">
+		     <input type="button" value="DIV" onclick="div()">
+ 		</form>
+	<script>
+		function sum()
+		 {
+			let num1=document.getElementById("x").value;
+			let num2=document.getElementById("y").value;
+			let sum=parseInt(num1)+parseInt(num2)
+					result.value=sum;
+		 }
+		function sub()
+		 {
+			let num1=document.getElementById("x").value;
+			let num2=document.getElementById("y").value;
+			let sub=parseInt(num1)-parseInt(num2);
+					result.value=sub;
+		 }
+		function mult()
+		 {
+		let num1=document.getElementById("x").value;
+			let num2=document.getElementById("y").value;
+			let mult=parseInt(num1)*parseInt(num2);
+					result.value=mult;
+		 }
+		function div()
+		 {
+			let num1=document.getElementById("x").value;
+			let num2=document.getElementById("y").value;
+			let div=parseInt(num1)/parseInt(num2);
+					result.value=div;
+		 }
+</script>
+
+	</body>
+</html>

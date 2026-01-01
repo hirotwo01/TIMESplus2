@@ -1,0 +1,26 @@
+<html>
+<head><title>JS Date Object</title></head>
+<body>
+<h2>JavaScript Date Objects</h2>
+<script>
+const d=new Date();
+document.write("Full Date:"+d);
+document.write("<br>");
+document.write("Year:"+d.getFullYear());
+document.write("<br>");
+document.write("Month:"+d.getMonth());
+document.write("<br>");
+document.write("Day:"+d.getDay());
+document.write("<br>");
+document.write("Time in Milliseconds:"+d.getTime());
+document.write("<br>");
+document.write("Hours:"+d.getHours()+"  Minutes:"+d.getMinutes()+"    Seconds:"+d.getSeconds());
+document.write("<br>");
+d.setFullYear(1991);
+document.write("Modified Year:"+d.getFullYear());
+document.write("<br>");
+d.setMonth(11);
+document.write("Modified Month:"+d.getMonth());
+</script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<DOCTYPE.html>
+<html>
+<head>
+<title> Array Object Demo </title>
+</head>
+<body>
+<script>
+//Array Literal
+let nameList=["Ram","Sita","Gita","Rita","Anil",25,1,6];
+document.write("Array 1 elements:"+nameList);
+document.write("<br>------------------------------<br>");
+//array using new keyboard with construtor
+//let names= new Array("Ram","Sita","Gita","Rita","Anil");
+nameList[10]="Aashish";
+document.write("ELement at third index is " +nameList[3]);
+document.write("<br>------------------------------<br>");
+document.write("Before sorting..");
+document.write("nameList");
+//sorting
+document.write("<br>------------------------------<br>");
+nameList.sort();
+document.write("<br>After sorting...");
+document.write(nameList);
+//Reverse
+nameList.reverse();
+document.write("<br>------------------------------<br>");
+document.write("after doing reverse:<br>");
+document.write(nameList);
+//pust-->insert new element at last
+nameList.push("ramlal");
+document.write("<br>------------------------------<br>");
+document.write("Array1 element after pushing:"+nameList);
+//pop-->remove last element 
+nameList.pop();
+document.write("<br>------------------------------<br>");
+document.write("Array1 element after popping:"+nameList);
+//shift-->remove element at first index
+nameList.shift();
+document.write("<br>------------------------------<br>");
+document.write("Array 1 element after shifting:"+nameList);
+//unshift-->>add new element to first index
+nameList.unshift("Apple");
+document.write("<br>------------------------------<br>");
+document.write("Array 1 elements after unshifting :"+nameList);
+document.write("<br>------------------------------<br>");
+document.write("total length of elements in Array1 is"+nameList.length);
+document.write("<br>------------------------------<br>");
+</script>
+</body>
+</html>

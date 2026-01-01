@@ -1,0 +1,23 @@
+<html>
+<head>
+<title>Simple Image in gallery with Mount Everest</title>
+<script>
+function enlarge(id)
+{
+var abc=document.getElementsByTagname('img')[id];
+abc.height=200;
+}
+function resize(id)
+{
+var abc=document.getElementsByTagname('img')[id];
+abc.height=150;
+}
+</script>
+</head>
+<body>
+<img src="Desert.jpg"height="150px"onmouseover="enlarge(0)"onmouseover="resize(0)">
+<img src="koala.jpg"height="150px"onmouseover="enlarge(1)"onmouseover="resize(1)">
+<img src="Lighthouse.jpg"height="150px"onmouseover="enlarge(2)"onmouseover="resize(2)">
+<img src="kalash.jpg"height="150px"onmouseover="enlarge(3)"onmouseover="resize(3)">
+</body>
+</html>

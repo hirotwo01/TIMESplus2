@@ -1,0 +1,31 @@
+<html>
+<head> <title> Method4 to create oject in  JavaScript using Class </title> </head>
+
+<body>
+<script>
+
+class student
+  {
+    constructor(roll,name)
+      {
+        this.roll=roll;
+        this.name=name;
+      }
+
+    getDetails()
+      {
+        document.write("Roll no."+this.roll+"<br>");
+        document.write("Name: "+this.name+"<br>");
+        document.write("<br>...................<br>");
+      }
+  }
+
+var student1 = new student(1,"Ram");
+var student2 = new student(2,"Sita");
+var student3 = new student(3,"Gita");
+student1.getDetails();
+student2.getDetails();
+student3.getDetails();
+
+</script> </body>
+</html>

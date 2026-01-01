@@ -1,0 +1,35 @@
+<html>
+<head>
+<title>simple login form</title>
+</head>
+<body>
+<form>
+<h2>LOGIN FORM</h2>
+<label>Username:</label>
+<input type ="text" size=15 id="name"required><br><br>
+<label>Password:</label>
+<input type ="password" size=15 id="pass" required><br><br>
+<input type="submit"value="Login" onclick="display()">
+<input type="reset"value="Reset">
+</form>
+<script>
+function display()
+{
+let username=document.getElementById("name").value;
+let pwd=document.getElementById("pass").value;
+if(username=="kalash"&&pwd=="76543")
+{
+alert("welcome"  +username);
+}
+else if(username==""&&pwd=="")
+{
+alert("ITS BLANK TF?");
+}
+else
+{
+alert("invalid username or password");
+}
+}
+</script>
+</body>
+</html>

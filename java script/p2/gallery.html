@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> Simple Gallery with mouse Event</title>
+
+
+<script> 
+function enlarge(id)
+{
+var abc=document.getElementsByTagName('img')[id];
+abc.height=200;
+}
+function resize(id)
+{
+var abc=document.getElementsByTagName('img')[id];
+abc.height=150;
+}
+</script>
+</head>
+<body>
+<img src="kalash.jpg" height ="140px" onmouseover ="enlarge(0)" onmouseout="resize(0)">
+<img src="Desert.jpg" height ="140px" onmouseover ="enlarge(1)" onmouseout="resize(1)">
+<video controls>
+   <source src="5cm per second.MP4">
+</video>
+</body>
+</html>

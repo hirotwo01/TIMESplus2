@@ -1,0 +1,20 @@
+<html>
+<head>
+<title>g. PRIME OR COMPOSITE USING JS</title>
+</head>
+<body>
+<script>
+let num,i,count=0;
+num=parseInt(prompt("enter the number"));
+for(i=1;i<=num;i++)
+{
+if(num%i==0)
+count++;
+}
+if(count==2)
+document.write(num+ " is a prime number");
+else
+document.write(num+ "is not a prime number");
+</script>
+</body>
+</html>
